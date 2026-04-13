@@ -1,0 +1,16 @@
+Weekly diagnosis prompt:
+
+Read the already persisted daily ledger and diagnose the latest weekly window.
+
+Hard constraints:
+- Do not rerun strategy selection unless the daily ledger is missing.
+- Do not change current_strategy.py.
+- Do not modify execution assumptions or evaluation rules.
+- Focus on overtrading, drawdown concentration, weak next-day acceptance, and pseudo-leader losses.
+
+Command:
+python scripts/weekly_diagnose.py --end-date YYYY-MM-DD
+
+Output:
+reports/weekly/YYYY-MM-DD/weekly_diagnosis.md
+reports/weekly_diagnosis_latest.md

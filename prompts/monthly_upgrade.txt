@@ -1,0 +1,17 @@
+Monthly upgrade prompt:
+
+Generate at most one challenger for the month, evaluate it with the fixed gate, and write an upgrade recommendation.
+
+Hard constraints:
+- Do not automatically replace strategies/current_strategy.py.
+- Do not generate multiple challengers for the same month unless --force is explicitly used for rerun/debug.
+- Do not alter fees, stamp duty, slippage, T+1, or the fixed evaluation gate.
+- Keep the strategy style as A-share 龙头超短; do not introduce trend-following logic.
+
+Command:
+python scripts/monthly_upgrade.py --month YYYY-MM
+
+Output:
+strategies/challengers/challenger_YYYY_MM.py
+reports/monthly_upgrade/YYYY-MM/upgrade_report.md
+reports/monthly_upgrade/YYYY-MM/upgrade_decision.json

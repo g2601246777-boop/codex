@@ -1,0 +1,14 @@
+Daily automation prompt:
+
+Run the current trunk strategy for one simulation date only.
+
+Hard constraints:
+- Use only records with date <= simulation date.
+- Do not modify fees, stamp duty, slippage, T+1, or evaluation rules.
+- Do not create or test new strategy logic in the daily run.
+- Persist ledger/trades.csv, ledger/positions.csv, ledger/equity_curve.csv, reports/daily_report.md, and evals/strategy_eval.json.
+
+Command:
+python scripts/daily_run.py --date YYYY-MM-DD
+
+If no date is supplied, the script uses the latest date available in data/raw/history_for_web.csv.
